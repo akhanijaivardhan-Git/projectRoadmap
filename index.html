@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roadmap</title>
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* BODY FIX */
+body{
+    background:#0d1321;
+    margin:0;
+}
+
+/* MAIN CONTAINER */
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:0 auto;
+    text-align:center;
+}
+
+/* NAVBAR */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 0;
+}
+
+ .logo{
+              font-size:32px;
+            
+            color: black;
+            background-color: aliceblue;
+            border-radius: 10px;
+            font-weight: bold;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+.nave-links{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+.nave-links a{
+    color:white;
+    text-decoration:none;
+}
+
+.auth{
+    display:flex;
+    gap:15px;
+    align-items:center;
+}
+
+.login{
+    color:white;
+}
+
+.signup{
+    background:#2563eb;
+    color:white;
+    padding:10px 20px;
+    border-radius:20px;
+    text-decoration:none;
+}
+
+/* HERO */
+.hero{
+    padding-top:80px;
+    color:white;
+}
+
+.hero h1{
+         font-size: 70px;
+            font-weight: 700px;
+             background:linear-gradient(90deg,#c084fc,#e879f9);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.hero p{
+    margin-top:20px;
+    line-height:1.6;
+}
+
+.hero button{
+    margin-top:30px;
+    padding:12px 20px;
+    border-radius:10px;
+    background:#0f172a;
+    color:white;
+    border:1px solid #334155;
+}
+
+/* ROADMAP */
+.roadmap,
+.roadmap2,
+.roadmap3
+
+{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+    justify-content:center;
+    margin-top:30px;
+}
+.roadmap9{
+     display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+    justify-content:center;
+    margin-top:30px;
+}
+
+/* CARDS */
+.card,
+.card1,
+.card2,
+.card4,
+.card9{
+      width:250px;
+    padding:20px;
+    background:#1e293b;
+    border:1px solid #334155;
+    color:white;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+
+  
+
+.card6{
+     width:250px;
+    padding:20px;
+    background:#1e293b;
+    border:1px solid #334155;
+    color:white;
+    border-radius:10px;
+    transition:0.3s;
+}
+.card7{
+    width:250px;
+    padding:20px;
+    
+    border:1px solid #334155;
+    color:white;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.card:hover{
+    background:#2563eb;
+    transform:translateY(-5px);
+}
+.card2:hover{
+    background:#2563eb;
+    transform:translateY(-5px);
+}
+
+/* HERO BUTTON SECTIONS */
+.hero3, .hero4, .hero5{
+    margin-top:50px;
+}
+
+.hero3 button,
+.hero4 button,
+.hero5 button,
+.hero6 button
+{
+    padding:12px 20px;
+    border-radius:10px;
+    background:#0f172a;
+    color:white;
+    border:1px solid #334155;
+}
+.hero9 button{
+        padding:12px 20px;
+    border-radius:10px;
+    background:#0f172a;
+    color:white;
+    border:1px solid #334155;
+}
+
+
+/* GUIDES */
+.guides-container{
+       width: 100%;      /* poori screen width */
+    /* image jaisi lambi height */
+    background: #fff;
+    text-align: left;
+    color: #000;
+    padding: 80px 150px;
+}
+
+.guides-container h2{
+ font-size: 60px;
+    margin-bottom: 50px;
+    font-weight: bold;
+}
+
+.guide-item{
+     font-size: 20px;
+    color: #0e0000;
+    margin-bottom: 40px;
+     border-bottom:1px solid gray;
+     gap: 50px;
+}
+.guide-item:hover{
+    color: #2563eb;
+    transform: translateY(-8px);
+
+}
+.hero8 button{
+    background: #1e293b;
+    color: white;
+     border-radius: 25px;
+     padding: 12px 14px;
+     font-size: 16px; 
+      border: 1px solid black; 
+}
+.hero8 button:hover{
+     background: #0b3daa;
+    transform: translateY(-8px)
+}
+
+/* ACTIVE */
+.actively-container{
+    width:100%;
+    background:rgb(248, 245, 245);
+    text-align:center;
+    padding:40px 20px;
+}
+.timeline{
+    position: relative;
+}
+
+.timeline::before{
+    content: "";
+    position: absolute;
+    left: 180px;
+    top: 0;
+    width: 2px;
+    height: 100%;
+    background: #d9d9d9;
+}
+
+.item{
+    display: flex;
+    gap: 50px;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.item::before{
+    content: "";
+    position: absolute;
+    left: 174px;
+    top: 5px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #dbe7ff;
+}
+
+.date{
+    width: 150px;
+    text-align: right;
+    color: #777;
+}
+
+.content{
+    font-size: 18px;
+    font-weight: 600;
+}
+.btn-box{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.btn-dark{
+    background: black;
+    color: white;
+    border: none;
+    padding: 18px 45px;
+    border-radius: 50px;
+    font-size: 20px;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.btn-light{
+    background: white;
+    color: #555;
+    border: 2px solid #d9d9d9;
+    padding: 18px 45px;
+    border-radius: 50px;
+    font-size: 20px;
+    cursor: pointer;
+}
+.btn-light:hover{
+    background: #00040c;
+    transform: translateY(-5px);
+}
+.btn-dark:hover{
+    background: #0d1321;
+     transform: translateY(-5px);
+
+}
+.community-container{
+     width:100%;
+    background:rgb(248, 245, 245);
+    text-align:center;
+    padding:40px 20px;
+}
+.community{
+    width: 90%;
+    margin: 100px auto;
+    text-align: center;
+}
+
+.community h1{
+    font-size: 72px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.text{
+    width: 700px;
+    margin: auto;
+    color: #777;
+    font-size: 24px;
+    line-height: 1.6;
+}
+
+.boxes{
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-top: 80px;
+}
+
+.box{
+    width: 280px;
+}
+
+.tag{
+    background: #42a5f5;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.box h2{
+    font-size: 60px;
+    margin: 20px 0 10px;
+    font-weight: 700;
+}
+
+.box p{
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.box button{
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #ccc;
+    background: white;
+    border-radius: 12px;
+    font-size: 18px;
+    cursor: pointer;
+}
+.box button:hover{
+    background: black;
+    color: white;
+    transform: translateY(-2px);
+}
+
+@media (max-width:768px){
+
+    .navbar,
+    .nave-links,
+    .auth{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .hero h1{
+        font-size:36px;
+    }
+
+    .hero p{
+        font-size:14px;
+    }
+
+    .card,
+    .card1,
+    .card2,
+    .card4,
+    .card6,
+    .card7,
+    .card9{
+        width:100%;
+    }
+
+    .guides-container{
+        padding:40px 20px;
+    }
+
+    .guides-container h2{
+        font-size:36px;
+    }
+
+    .community h1{
+        font-size:40px;
+    }
+
+    .text{
+        width:100%;
+        font-size:18px;
+    }
+
+    .boxes{
+        flex-direction:column;
+        align-items:center;
+        gap:30px;
+    }
+
+    .box{
+        width:100%;
+        max-width:300px;
+    }
+
+    .timeline::before{
+        left:15px;
+    }
+
+    .item{
+        flex-direction:column;
+        padding-left:35px;
+        gap:10px;
+    }
+
+    .item::before{
+        left:9px;
+    }
+
+    .date{
+        width:auto;
+        text-align:left;
+    }
+
+    .btn-box{
+        flex-direction:column;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <div class="logo">G</div>
+
+        <ul class="nave-links">
+              <li> <a href="#">☰</a></li>
+                <li><a href="#">Roadmap ▴</a></li>
+                <li><a href="#">AI Tutar ▾</a></li>
+                <li><a href="#" style="color: goldenrod;">⚡Upgrade to pro</a></li>
+        </ul>
+
+        <div class="auth">
+            <a class="login" href="#">Login</a>
+            <a class="signup" href="#">Signup</a>
+        </div>
+    </div>
+
+    <!-- HERO -->
+    <div class="hero">
+        <h1>Developer Roadmaps</h1>
+        <p>roadmap.sh is a community effort to create roadmaps, guides and other educational content to help <br>
+             guide developers in picking up a path and guide their learnings.</p>
+        <button>Role-Based Roadmap</button>
+    </div>
+
+    <!-- CARDS -->
+    <div class="roadmap">
+        <div class="card">Frontend</div>
+        <div class="card">Backend</div>
+        <div class="card">DevOps</div>
+
+          <div class="card">Frontend</div>
+        <div class="card">Backend</div>
+        <div class="card">DevOps</div>
+
+          <div class="card">Frontend</div>
+        <div class="card">Backend</div>
+        <div class="card">DevOps</div>
+
+          <div class="card">Frontend</div>
+        <div class="card">Backend</div>
+        <div class="card">DevOps</div>
+
+          <div class="card">Frontend</div>
+        <div class="card">Backend</div>
+        <div class="card">DevOps</div>
+
+          <div class="card">Frontend</div>
+        <div class="card">Backend</div>
+        <div class="card">DevOps</div>
+
+          <div class="card">Frontend</div>
+        <div class="card">Backend</div>
+        <div class="card">DevOps</div>
+
+          <div class="card">Frontend</div>
+        <div class="card">Backend</div>
+        <div class="card">DevOps</div>
+    </div>
+
+    <div class="hero3">
+        <button>Skill Based Roadmap</button>
+    </div>
+    <br>
+
+    <div class="roadmap2">
+        <div class="card2">SQL</div>
+        <div class="card2">CS</div>
+        <div class="card2">React</div>
+
+            <div class="card2">SQL</div>
+        <div class="card2">CS</div>
+        <div class="card2">React</div>
+
+            <div class="card2">SQL</div>
+        <div class="card2">CS</div>
+        <div class="card2">React</div>
+
+            <div class="card2">SQL</div>
+        <div class="card2">CS</div>
+        <div class="card2">React</div>
+
+            <div class="card2">SQL</div>
+        <div class="card2">CS</div>
+        <div class="card2">React</div>
+
+            <div class="card2">SQL</div>
+        <div class="card2">CS</div>
+        <div class="card2">React</div>
+
+            <div class="card2">SQL</div>
+        <div class="card2">CS</div>
+        <div class="card2">React</div>
+
+            <div class="card2">SQL</div>
+        <div class="card2">CS</div>
+        <div class="card7">+Create----------------</div>
+
+    </div>
+<br>
+      <div class="hero6">
+        <button>Project ideas</button>
+    </div>
+ <div class="roadmap3">
+      <div class="card6">Frontend</div>
+       <div class="card6">Frontend</div>
+       <div class="card6">Frontend</div>
+         <div class="card6">Frontend</div>
+     
+
+      
+ </div>
+ <br>
+ <div class="hero9">
+    <button>Best Practices</button>
+ </div>
+ <div class="roadmap9">
+    <div class="card9">Frontend</div>
+    <div class="card9">Frontend</div>
+    <div class="card9">Frontend</div>
+    <div class="card9">Frontend</div>
+
+    <div class="card9">Frontend</div>
+    <div class="card9">Frontend</div>
+ </div>
+
+</div>
+
+<!-- GUIDES -->
+<div class="guides-container">
+    <h2>Guides</h2>
+    <div class="guide-item"> <p>Python Backend Development: Build Your First AP.<button style="background-color: rgb(21, 161, 207); color: white; border: none; font-size: 14px;">NEW JUNE</button></p></div>
+    <div class="guide-item"><p>Python Backend Frameworks: How to Choose the Right One.<button style="background-color: rgb(21, 161, 207); color: white; border: none; font-size: 14px;">NEW JUNE</button></p></div>
+   
+     <div class="guide-item"><p>Python KeyError Exceptions: Causes and Fixes Explained. <button style="background-color: rgb(21, 161, 207); color: white; border: none; font-size: 14px;">NEW JUNE</button></p></div>
+      <div class="guide-item"><p>Python Null (None): Guide to Missing Values and NoneType. <button style="background-color: rgb(21, 161, 207); color: white; border: none; font-size: 14px;">NEW JUNE</button></p></div>
+       <div class="guide-item"><p>Python Return Multiple Values: 4 Methods & Examples <button style="background-color: rgb(21, 161, 207); color: white; border: none; font-size: 14px;">NEW JUNE</button></p></div>
+<br>
+
+       <div class="hero8">
+        <button>Viwe All Guides</button>
+       </div>
+</div>
+
+<!-- FOOTER -->
+<div class="actively-container">
+    <h1>🚀 Actively Maintained</h1>
+    <br>
+    <p>We are always improving our content, adding <br>
+         new resources and adding features to enhance your learning experience.</p>
+         <br>
+<div class="timeline">
+
+  <div class="item">
+    <div class="date">25 May, 2026</div>
+    <div class="content">Network Engineer, Python Guides, Newsletters</div>
+  </div>
+
+  <div class="item">
+    <div class="date">28 Apr, 2026</div>
+    <div class="content">OpenClaw, LeetCode and Newsletters</div>
+  </div>
+
+  <div class="item">
+    <div class="date">26 Mar, 2026</div>
+    <div class="content">Scala Roadmap, AI Engineer Review</div>
+  </div>
+
+  <div class="item">
+    <div class="date">27 Feb, 2026</div>
+    <div class="content">Claude Code, Vibe Coding and AI in Guides</div>
+  </div>
+
+  <div class="item">
+    <div class="date">31 Jan, 2026</div>
+    <div class="content">Ruby, Rails, Django and Reviews</div>
+  </div>
+
+  <div class="item">
+    <div class="date">31 Dec, 2025</div>
+    <div class="content">Elasticsearch, WordPress, DevsecOps and AI in Guides</div>
+  </div>
+
+  <div class="item">
+    <div class="date">18 Nov, 2025</div>
+    <div class="content">Swift & SwiftUI, Shell/Bash, Laravel and Feedback Button</div>
+  </div>
+
+  <div class="item">
+    <div class="date">18 Oct, 2025</div>
+    <div class="content">HTML, CSS and livestream session</div>
+  </div>
+
+  <div class="item">
+    <div class="date">23 Sep, 2025</div>
+    <div class="content">Kotlin, NextJS and BI Analyst Roadmaps</div>
+  </div>
+
+  <div class="item">
+    <div class="date">22 Aug, 2025</div>
+    <div class="content">Data Engineering, Machine Learning Roadmap and more.</div>
+  </div>
+
+
+  <div class="btn-box">
+
+    <button class="btn-dark">
+        View Full Changelog
+    </button>
+
+    <button class="btn-light">
+        🔔 Subscribe for Notifications
+    </button>
+
+</div>
+
+</div>        
+</div>
+
+<div class="community-container">
+    <section class="community">
+
+    <h1>Join the Community</h1>
+
+    <p class="text">
+        roadmap.sh is the 6th most starred project on GitHub and is visited by
+        hundreds of thousands of developers every month.
+    </p>
+
+    <div class="boxes">
+
+        <div class="box">
+            <span class="tag">Rank out of 20M!</span>
+            <h2>357K</h2>
+            <p>GitHub Stars</p>
+            <button>★ Star us on GitHub</button>
+        </div>
+
+        <div class="box">
+            <span class="tag">+90k every month</span>
+            <h2>+2.8M</h2>
+            <p>Registered Users</p>
+            <button>👤 Register yourself</button>
+        </div>
+
+        <div class="box">
+            <span class="tag">+2k every month</span>
+            <h2>48K</h2>
+            <p>Discord Members</p>
+            <button>🎮 Join on Discord</button>
+        </div>
+
+    </div>
+
+</section>
+</div>
+
+</body>
+</html>
